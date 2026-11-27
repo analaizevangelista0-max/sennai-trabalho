@@ -82,3 +82,37 @@ button{
     margin: 10px;
     font-size: 16px;
 }
+
+
+body {
+    background-color: s#e4e3e17c;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: darkgreen;
+}
+
+h2 {
+    color: rgba(10, 73, 29, 0.623);
+}
+
+p {
+    color: darkgreen;
+    font-size: 18px;
+}
+
+img {
+    width: 150px;
+}
+
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+
